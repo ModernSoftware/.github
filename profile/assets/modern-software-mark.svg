@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" role="img" aria-labelledby="title desc">
+  <title id="title">Modern Software network mark</title>
+  <desc id="desc">Connected circular nodes forming a technical network symbol.</desc>
+  <defs>
+    <linearGradient id="msPurple" x1="20" x2="200" y1="20" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8F82FF"/>
+      <stop offset="0.48" stop-color="#6B57E8"/>
+      <stop offset="1" stop-color="#30238C"/>
+    </linearGradient>
+    <filter id="glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g fill="none" stroke="url(#msPurple)" stroke-width="5" stroke-linecap="round" opacity=".98">
+    <path d="M48 72 L110 36 L172 72 L172 148 L110 184 L48 148 Z"/>
+    <path d="M48 72 L110 110 L172 72"/>
+    <path d="M48 148 L110 110 L172 148"/>
+    <path d="M110 36 L110 184"/>
+    <path d="M48 72 L48 148" opacity=".55"/>
+    <path d="M172 72 L172 148" opacity=".55"/>
+  </g>
+  <g filter="url(#glow)" fill="url(#msPurple)">
+    <circle cx="48" cy="72" r="19"/>
+    <circle cx="110" cy="36" r="19"/>
+    <circle cx="172" cy="72" r="22"/>
+    <circle cx="110" cy="110" r="18"/>
+    <circle cx="48" cy="148" r="19"/>
+    <circle cx="110" cy="184" r="19"/>
+    <circle cx="172" cy="148" r="22"/>
+  </g>
+</svg>
